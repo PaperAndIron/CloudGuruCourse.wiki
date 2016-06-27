@@ -1,0 +1,1 @@
+![Atlanta skyline](https://upload.wikimedia.org/wikipedia/commons/d/d9/Atlanta_Downtown_Skyline.jpg)
